@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  Mad Tower
 //
-//  Created by Jamie Thomas on 5/11/26.
+//  Created by Aediliss on 5/11/26.
 //
 
 import SwiftUI
